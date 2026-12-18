@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WhackAMole" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/game_purple</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:colorBackground">@android:color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:statusBarColor">@color/game_purple</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+    <color name="game_purple">#6750A4</color>
+</resources>
