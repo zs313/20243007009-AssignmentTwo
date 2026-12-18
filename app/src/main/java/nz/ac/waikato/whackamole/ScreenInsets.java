@@ -10,6 +10,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 
 /** Keeps the XML content clear of the system bars while matching the reference bar colours. */
 final class ScreenInsets {
@@ -17,6 +18,10 @@ final class ScreenInsets {
 
     static void apply(Activity activity) {
         WindowCompat.setDecorFitsSystemWindows(activity.getWindow(), false);
+        WindowInsetsControllerCompat controller = WindowCompat.getInsetsController(
+                activity.getWindow(), activity.getWindow().getDecorView());
+        controller.setAppearanceLightStatusBars(false);
+        controller.setAppearanceLightNavigationBars(false);
         FrameLayout content = activity.findViewById(android.R.id.content);
         View layout = content.getChildAt(0);
         View statusBar = new View(activity);

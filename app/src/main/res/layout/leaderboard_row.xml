@@ -22,7 +22,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="3"
-        android:paddingStart="8dp"
+        android:paddingHorizontal="8dp"
         android:textAppearance="?attr/textAppearanceBodyMedium" />
 
     <TextView
@@ -30,6 +30,6 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_weight="2"
-        android:paddingStart="10dp"
+        android:paddingHorizontal="10dp"
         android:textAppearance="?attr/textAppearanceBodyMedium" />
 </LinearLayout>

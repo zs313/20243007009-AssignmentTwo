@@ -5,7 +5,9 @@
     android:background="@android:color/white"
     android:orientation="vertical">
 
-    <ImageView style="@style/GameTitleImage" />
+    <ImageView
+        style="@style/GameTitleImage"
+        android:contentDescription="@string/app_name" />
 
     <TextView
         style="@style/PurpleHeading"

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/white"
@@ -14,6 +15,7 @@
         <ImageView
             style="@style/GameTitleImage"
             android:layout_weight="3"
+            android:contentDescription="@string/app_name"
             android:paddingTop="20dp" />
 
         <LinearLayout
@@ -33,8 +35,10 @@
         </LinearLayout>
     </LinearLayout>
 
+    <!-- Mole.setVisible provides a description for the current state of each hole. -->
     <LinearLayout
-        style="@style/MoleRow">
+        style="@style/MoleRow"
+        tools:ignore="ContentDescription">
 
         <ImageView
             android:id="@+id/iv_without_mole_01"
@@ -50,7 +54,8 @@
     </LinearLayout>
 
     <LinearLayout
-        style="@style/MoleRow">
+        style="@style/MoleRow"
+        tools:ignore="ContentDescription">
 
         <ImageView
             android:id="@+id/iv_without_mole_04"
@@ -66,7 +71,8 @@
     </LinearLayout>
 
     <LinearLayout
-        style="@style/MoleRow">
+        style="@style/MoleRow"
+        tools:ignore="ContentDescription">
 
         <ImageView
             android:id="@+id/iv_without_mole_07"
