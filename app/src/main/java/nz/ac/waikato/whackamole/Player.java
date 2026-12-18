@@ -8,11 +8,11 @@ public final class Player {
     private final int playerScore;
     private final AvatarColour avatarColour;
 
-    Player(String name, Drawable avatar, int score, AvatarColour avatarColour) {
+    public Player(String name, Avatar avatar, int score) {
         playerName = name;
-        playerAvatar = avatar;
+        playerAvatar = avatar.image();
         playerScore = score;
-        this.avatarColour = avatarColour;
+        avatarColour = avatar.colour();
     }
 
     public String getPlayerName() {
@@ -30,4 +30,7 @@ public final class Player {
     AvatarColour getAvatarColour() {
         return avatarColour;
     }
+
+    /** Pairs the rendered avatar with the colour used to restore it from a saved score. */
+    public record Avatar(Drawable image, AvatarColour colour) {}
 }

@@ -28,6 +28,7 @@ public final class Leaderboard {
         return leaderboardInstance;
     }
 
+    // Load the saved scores on the first leaderboard or player screen visit in each process.
     synchronized void load(Context context) {
         if (preferences != null) {
             return;
@@ -56,6 +57,7 @@ public final class Leaderboard {
     public synchronized void updateLeaderboard(Player newPlayer) {
         leaderboard.add(newPlayer);
         keepHighestScores();
+        // Persist only the ranked top five after each submitted score.
         save();
     }
 

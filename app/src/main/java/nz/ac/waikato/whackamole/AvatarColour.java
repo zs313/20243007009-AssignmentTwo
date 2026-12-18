@@ -4,7 +4,7 @@ import android.content.Context;
 
 import androidx.appcompat.content.res.AppCompatResources;
 
-enum AvatarColour {
+public enum AvatarColour {
     GREY(R.id.avatar_grey, R.drawable.img_grey_mole),
     BLUE(R.id.avatar_blue, R.drawable.img_blue_mole),
     ORANGE(R.id.avatar_orange, R.drawable.img_orange_mole),
@@ -30,6 +30,8 @@ enum AvatarColour {
     }
 
     Player createPlayer(Context context, String name, int score) {
-        return new Player(name, AppCompatResources.getDrawable(context, imageId), score, this);
+        Player.Avatar avatar = new Player.Avatar(AppCompatResources.getDrawable(context, imageId),
+                this);
+        return new Player(name, avatar, score);
     }
 }
