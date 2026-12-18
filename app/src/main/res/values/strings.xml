@@ -22,5 +22,6 @@
     <string name="avatar_required">Choose an avatar colour</string>
     <string name="leaderboard_name">%1$s scored:</string>
     <string name="leaderboard_points">%1$d</string>
+    <string name="no_scores">No scores yet</string>
 </resources>
 

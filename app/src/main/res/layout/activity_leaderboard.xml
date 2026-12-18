@@ -11,11 +11,26 @@
         style="@style/PurpleHeading"
         android:text="@string/leaderboard" />
 
-    <LinearLayout
-        android:id="@+id/leaderboard_entries"
+    <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_margin="20dp"
-        android:layout_weight="9"
-        android:orientation="vertical" />
+        android:layout_weight="9">
+
+        <ListView
+            android:id="@+id/leaderboard_entries"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@null" />
+
+        <TextView
+            android:id="@+id/leaderboard_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="@string/no_scores"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            android:visibility="gone" />
+    </FrameLayout>
 </LinearLayout>
