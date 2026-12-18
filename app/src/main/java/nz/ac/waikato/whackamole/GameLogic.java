@@ -1,5 +1,6 @@
 package nz.ac.waikato.whackamole;
 
+import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
@@ -149,6 +150,7 @@ public final class GameLogic {
         long now = SystemClock.elapsedRealtime();
         if (isGameRunning && now < endTime && now < nextMoleTime && mole.isVisible()) {
             currentScore++;
+            // Consume this appearance immediately so repeated taps cannot score again.
             hideMole();
             updateScoreText();
         }
@@ -170,5 +172,9 @@ public final class GameLogic {
         Intent results = new Intent(context, PlayerActivity.class);
         results.putExtra(PlayerActivity.EXTRA_SCORE, currentScore);
         context.startActivity(results);
+        // Remove the completed game before Back can target it during the transition.
+        if (context instanceof Activity activity) {
+            activity.finish();
+        }
     }
 }

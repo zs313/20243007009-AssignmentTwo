@@ -51,5 +51,6 @@ public final class PlayerActivity extends AppCompatActivity {
         leaderboardInstance.updateLeaderboard(avatar.createPlayer(getApplicationContext(),
                 name, finalScore));
         startActivity(new Intent(this, LeaderboardActivity.class));
+        finish();
     }
 }
